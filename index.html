@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#faf8f2" />
   <title>Happy New Year 2027, Deepthi</title>
-  <meta name="description" content="An enchanted botanical watercolor New Year 2027 stationery card crafted just for Deepthi." />
+  <meta name="description" content="A 3-minute enchanted botanical watercolor New Year 2027 film crafted exclusively for Deepthi." />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%231e3a34'/%3E%3Cpath d='M32 14c7 8 11 16 11 24 0 7-5 12-11 12s-11-5-11-12c0-8 4-16 11-24z' fill='%23dce8dc'/%3E%3Ccircle cx='32' cy='36' r='4' fill='%23d4a24c'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -13,17 +13,17 @@
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <!-- Golden sparkler cursor trail + ambient fireflies canvas -->
   <canvas id="gardenCanvas" aria-hidden="true"></canvas>
   <div class="paper-wash" aria-hidden="true"></div>
+  <div id="reelBar" class="reel-bar" aria-hidden="true"></div>
 
-  <!-- Wax Seal Intro Gate -->
+  <!-- Wax Seal Gate -->
   <div id="introGate" class="gate-backdrop" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
     <div class="envelope-card">
       <div class="wax-seal" aria-hidden="true">D</div>
-      <p class="gate-eyebrow">Sealed with warmth &middot; 2027</p>
+      <p class="gate-eyebrow">A 3-Minute Garden Letter &middot; 2027</p>
       <h1 id="gateTitle" class="gate-title">For <em>Deepthi</em></h1>
-      <p class="gate-copy">A quiet little garden letter awaits inside. Would you like delicate harp chimes as the pages turn?</p>
+      <p class="gate-copy">Break the seal, pause for three quiet minutes, and let the pages turn slowly. Best enjoyed with harp chimes on.</p>
       <div class="gate-actions">
         <button id="startWithSound" class="btn btn-emerald" type="button">Break seal with chimes</button>
         <button id="startSilent" class="btn btn-ivory" type="button">Open quietly</button>
@@ -31,41 +31,88 @@
     </div>
   </div>
 
-  <div id="reelBar" class="reel-bar" aria-hidden="true"></div>
-
-  <!-- Top HUD -->
+  <!-- Minimal Top HUD (No Next/Back buttons) -->
   <header class="hud">
     <div class="botanical-pill">For Deepthi &middot; 2027</div>
-    <nav id="progressDots" class="progress-dots" aria-label="Story scenes"></nav>
     <button id="soundToggle" class="icon-btn" type="button" aria-label="Toggle chimes" aria-pressed="false" title="Toggle chimes">
       <svg class="icon-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>
       <svg class="icon-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
     </button>
   </header>
 
-  <main class="stage">
-    <!-- Scene 0: Opening -->
-    <section class="scene active" data-scene="0">
+  <main class="stage" id="stage">
+    <!-- 0 -->
+    <section class="scene active" data-duration="6500">
       <div class="scene-inner center-text">
-        <p class="eyebrow anim-in">A quiet note before midnight</p>
+        <p class="eyebrow anim-in">Page 01 &middot; Before midnight</p>
         <h2 class="display-xl anim-in d1">Dear <em>Deepthi,</em></h2>
-        <p class="subline anim-in d2">Some people carry the calm, gentle kind of warmth that makes every ordinary day feel lighter.</p>
-        <p class="hand-note anim-in d3">(yes, I'm talking about you.)</p>
+        <p class="subline anim-in d2">Take three gentle minutes right here—no hurry, no noise.</p>
       </div>
     </section>
 
-    <!-- Scene 1: Realization -->
-    <section class="scene" data-scene="1">
+    <!-- 1 -->
+    <section class="scene" data-duration="7500">
+      <div class="scene-inner center-text">
+        <p class="eyebrow anim-in">Something true</p>
+        <h2 class="display-md anim-in d1">Some people carry the calm, gentle kind of warmth that makes every ordinary day feel lighter.</h2>
+        <p class="hand-note anim-in d2">(yes, I'm talking about you.)</p>
+      </div>
+    </section>
+
+    <!-- 2 -->
+    <section class="scene" data-duration="8000">
       <div class="scene-inner center-text">
         <p class="eyebrow anim-in">Turning the final page</p>
         <h2 class="display-md anim-in d1">As 2026 closes softly behind us...</h2>
-        <p class="display-italic anim-in d2">I didn't want to tuck your wish inside a hurried chat bubble.</p>
+        <p class="display-italic anim-in d2">let's pause for a moment to honour everything it held.</p>
         <div class="gold-rule anim-in d3" aria-hidden="true"></div>
       </div>
     </section>
 
-    <!-- Scene 2: Frosted Chat Card -->
-    <section class="scene" data-scene="2">
+    <!-- 3 -->
+    <section class="scene" data-duration="9000">
+      <div class="scene-inner center-text">
+        <p class="eyebrow anim-in">Quiet memories</p>
+        <h2 class="display-md anim-in d1">This year wasn't just dates on a calendar.</h2>
+        <div class="recap-chips anim-in d2">
+          <span>soft conversations</span>
+          <span>small breakthroughs</span>
+          <span>tender lessons</span>
+          <span>moments of grace</span>
+        </div>
+        <p class="hand-note anim-in d3">every single petal mattered.</p>
+      </div>
+    </section>
+
+    <!-- 4 -->
+    <section class="scene" data-duration="9000">
+      <div class="scene-inner center-text">
+        <p class="eyebrow anim-in">Quietly honest</p>
+        <h2 class="display-md anim-in d1">Some days tested your stillness more than anyone knew.</h2>
+        <p class="subline anim-in d2">And yet you met them with kindness, patience, and a grace that's genuinely rare to witness.</p>
+      </div>
+    </section>
+
+    <!-- 5 -->
+    <section class="scene" data-duration="9500">
+      <div class="scene-inner center-text">
+        <p class="eyebrow anim-in">Gratitude</p>
+        <h2 class="display-md anim-in d1">Thank you for the warmth you bring into the lives lucky enough to know you.</h2>
+        <p class="hand-note anim-in d2">I hope you never forget how deeply valued you are.</p>
+      </div>
+    </section>
+
+    <!-- 6 -->
+    <section class="scene" data-duration="8000">
+      <div class="scene-inner center-text">
+        <p class="eyebrow anim-in">Earlier tonight</p>
+        <h2 class="display-md anim-in d1">I opened a chat to leave you a New Year wish...</h2>
+        <p class="display-italic anim-in d2">and paused at the very first line.</p>
+      </div>
+    </section>
+
+    <!-- 7: Typing Draft -->
+    <section class="scene" data-scene="chat" data-duration="11000">
       <div class="scene-inner center-text">
         <p class="eyebrow anim-in">First attempt</p>
         <div class="frost-chat anim-in d1">
@@ -74,37 +121,86 @@
             <span>New Year Note &middot; Draft</span>
           </div>
           <p class="frost-line"><span id="chatTyped"></span><span class="gold-caret" aria-hidden="true"></span></p>
-          <div id="smallTag" class="small-tag">Words alone felt too small</div>
+          <div class="small-tag">Words alone felt too small</div>
         </div>
         <p id="chatFoot" class="subline compact anim-in d2">Watching the cursor hesitate...</p>
       </div>
     </section>
 
-    <!-- Scene 3: Bloom Reveal -->
-    <section class="scene" data-scene="3">
+    <!-- 8 -->
+    <section class="scene" data-duration="8000">
       <div class="scene-inner center-text">
-        <p class="eyebrow anim-in">So instead, I planted a wish</p>
-        <p class="display-md anim-in d1">That your whole 2027 gets to</p>
-        <div class="bloom-word anim-in d2" aria-label="Bloom">
-          <span>B</span><span>L</span><span>O</span><span>O</span><span>M</span>
-        </div>
-        <p class="hand-note anim-in d3">in its own unhurried, golden way.</p>
+        <p class="eyebrow anim-in">So instead</p>
+        <h2 class="display-md anim-in d1">I wanted to leave you a letter made of light, patience, and wildflowers.</h2>
       </div>
     </section>
 
-    <!-- Scene 4: Interactive Firefly Garden -->
-    <section class="scene" data-scene="4">
+    <!-- 9: BLOOM -->
+    <section class="scene" data-duration="8500">
+      <div class="scene-inner center-text">
+        <p class="eyebrow anim-in">May your whole 2027</p>
+        <div class="bloom-word anim-in d1" aria-label="Bloom">
+          <span>B</span><span>L</span><span>O</span><span>O</span><span>M</span>
+        </div>
+        <p class="hand-note anim-in d2">in its own unhurried, golden way.</p>
+      </div>
+    </section>
+
+    <!-- 10: Wishes 1 -->
+    <section class="scene" data-duration="10000">
+      <div class="scene-inner center-text">
+        <p class="eyebrow anim-in">Blessings for 2027 &middot; Part I</p>
+        <div class="poetic-stack">
+          <p class="poetic-line anim-in">Doors that open gently without you having to force them.</p>
+          <p class="poetic-line anim-in d2">Mornings that arrive quietly, full of sunlight and ease.</p>
+          <p class="poetic-line anim-in d3">A heart that feels deeply safe wherever it lands.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11: Wishes 2 -->
+    <section class="scene" data-duration="10000">
+      <div class="scene-inner center-text">
+        <p class="eyebrow anim-in">Blessings for 2027 &middot; Part II</p>
+        <div class="poetic-stack">
+          <p class="poetic-line gold anim-in">Conversations that stretch past midnight and still feel short.</p>
+          <p class="poetic-line gold anim-in d2">Little ordinary joys that catch you smiling by surprise.</p>
+          <p class="poetic-line gold anim-in d3">And every kindness you've offered returning tenfold.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12: Interactive Fireflies -->
+    <section class="scene" data-scene="fireflies" data-interactive="true">
       <div class="scene-inner center-text">
         <p class="eyebrow">Gather your fireflies &middot; <span id="fireflyCount">0</span> / 5 caught</p>
         <h2 class="display-md">Tap each glowing firefly to light your wishing jar</h2>
         <div id="fireflyField" class="firefly-field" role="group" aria-label="Interactive fireflies"></div>
-        <div id="bloomWish" class="bloom-wish" aria-live="polite">Each golden light carries a small wish for you.</div>
-        <button id="toWreathBtn" class="btn btn-emerald hidden-btn" type="button">Open your keepsake card &rarr;</button>
+        <div id="bloomWish" class="bloom-wish" aria-live="polite">The letter pauses gently until all five are gathered.</div>
       </div>
     </section>
 
-    <!-- Scene 5: Watercolor Wreath Invitation + 3D Blessing Card -->
-    <section class="scene" data-scene="5">
+    <!-- 13: Countdown -->
+    <section class="scene" data-scene="countdown" data-duration="8500">
+      <div class="scene-inner center-text">
+        <p class="eyebrow anim-in">A breath before midnight</p>
+        <div id="countdownNum" class="countdown-num">3</div>
+        <p class="display-italic anim-in d2">step lightly into what comes next.</p>
+      </div>
+    </section>
+
+    <!-- 14: 2027 Greeting -->
+    <section class="scene" data-scene="year" data-duration="9500">
+      <div class="scene-inner center-text">
+        <p class="eyebrow anim-in">Welcome</p>
+        <div class="big-year anim-in d1">2027</div>
+        <h2 class="display-lg anim-in d2">Happy New Year, <em>Deepthi.</em></h2>
+        <p class="hand-note anim-in d3">may this year love you back just as warmly.</p>
+      </div>
+    </section>
+
+    <!-- 15: Wreath Invitation + 3D Blessing Card -->
+    <section class="scene" data-scene="wreath" data-duration="32000">
       <div class="scene-inner invite-grid">
         <div class="wreath-card anim-in">
           <div class="wreath-frame">
@@ -123,12 +219,11 @@
           <p class="stationery-body">
             May 2027 greet you with unhurried mornings, deeply meaningful conversations, dreams blooming quietly into reality, and the kind of joy that lingers long after the sparklers fade. You truly deserve a year that loves you back.
           </p>
-          <p class="letter-sign">With warmth &amp; gratitude</p>
+          <p class="letter-sign">With warmth &amp; gratitude, Manish</p>
 
-          <!-- 3D Flip Blessing Card -->
           <div class="blessing-area">
             <button id="flipBlessingBtn" class="blessing-card" type="button" aria-label="Flip for a 2027 blessing">
-              <div class="blessing-inner" id="blessingInner">
+              <div class="blessing-inner">
                 <div class="blessing-face blessing-front">
                   <span class="blessing-eyebrow">Tap to draw</span>
                   <strong>Your 2027 Blessing Card</strong>
@@ -146,8 +241,8 @@
       </div>
     </section>
 
-    <!-- Scene 6: Wishing Jar Finale -->
-    <section class="scene" data-scene="6">
+    <!-- 16: Finale + Insta Mention -->
+    <section class="scene" data-scene="finale" data-interactive="true">
       <div class="scene-inner center-text">
         <div class="jar-frame anim-in">
           <img src="./assets/keepsake.jpg" alt="Vintage glass wishing jar tied with sage silk ribbon filled with glowing golden fireflies and jasmine" />
@@ -170,18 +265,12 @@
 
         <div class="finale-actions anim-in d4">
           <button id="sparkleBtn" class="btn btn-emerald" type="button">Scatter golden dust</button>
-          <button id="replayBtn" class="btn btn-ivory" type="button">Replay note</button>
+          <button id="replayBtn" class="btn btn-ivory" type="button">Replay letter</button>
         </div>
         <p class="made-by anim-in d4">Curated for Deepthi &middot; by Manish</p>
       </div>
     </section>
   </main>
-
-  <footer class="bottom-nav">
-    <button id="prevBtn" class="nav-pill" type="button">&larr; Back</button>
-    <span id="navHint" class="nav-hint">Move cursor for sparklers</span>
-    <button id="nextBtn" class="nav-pill nav-emerald" type="button">Next &rarr;</button>
-  </footer>
 
   <script src="./script.js"></script>
 </body>
