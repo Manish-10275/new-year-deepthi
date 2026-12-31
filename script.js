@@ -32,20 +32,20 @@
   const replayBtn = document.getElementById('replayBtn');
 
   const fireflyWishes = [
-    { label: 'I', text: 'Grace and gentle mornings that never feel rushed.' },
-    { label: 'II', text: 'Deep belly laughs that leave your heart feeling light.' },
-    { label: 'III', text: 'Moments and places that instantly feel like home.' },
-    { label: 'IV', text: 'Quiet confidence for every single dream you hold.' },
-    { label: 'V', text: 'A year that loves you back with just as much warmth.' }
+    { label: 'I', text: 'Every career leap & big idea you dream up landing effortlessly.' },
+    { label: 'II', text: 'Deep belly laughs and startup talks that turn into real milestones.' },
+    { label: 'III', text: 'Someone who listens to your heart as patiently as you listen to mine.' },
+    { label: 'IV', text: 'Quiet confidence for every single chapter you are building.' },
+    { label: 'V', text: 'A radiant 2027 that loves you back with just as much warmth.' }
   ];
 
   const blessings = [
     'Something wonderful is already quietly making its way to you.',
-    'This year, the right doors open gently without you having to force them.',
+    'One of those big startup & career dreams starts clicking into place this year.',
+    'The right doors open gently without you having to force them.',
     'May peace follow you into every room you walk into.',
     'You are stepping into a season where your kindness returns tenfold.',
-    'Expect at least three unforgettable evenings you haven’t even planned yet.',
-    'Your calm strength is going to carry you somewhere truly beautiful.'
+    'Your calm clarity is going to carry you somewhere truly extraordinary.'
   ];
   let blessingIdx = 0;
 
